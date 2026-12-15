@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market News | Insights Market</title>
+<meta name="description" content="Read the latest approved market research updates, sector commentary and stock-specific notes from Insights Market.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#">
+      <img class="brand__logo" src="https://insights.market/static/images/logo-color.png" alt="Insights Market">
+      <span class="brand__sep" aria-hidden="true"></span>
+      <span class="brand__label">Market News</span>
+    </a>
+
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="#">Market</a><span class="crumbs__sep">/</span><span>Market News</span>
+    </nav>
+
+    <div class="topbar__spacer"></div>
+
+    <label class="search" for="search">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input id="search" type="search" placeholder="Search updates, stocks, sectors…" aria-label="Search updates" autocomplete="off">
+    </label>
+  </div>
+</header>
+
+<main>
+  <!-- ============ PAGE HEAD ============ -->
+  <section class="pagehead wrap">
+    <div class="pagehead__text">
+      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live Market Commentary</p>
+      <h1 class="pagehead__title">Market News</h1>
+      <p class="pagehead__sub">Approved market research updates, sector commentary and stock-specific notes — all in one clean feed.</p>
+    </div>
+    <div class="pagehead__stats" id="stats" aria-live="polite"></div>
+  </section>
+
+  <!-- ============ STICKY TOOLBAR ============ -->
+  <section class="wrap toolbar-wrap">
+    <div class="toolbar">
+      <div class="chips" id="chips" role="tablist" aria-label="Filter updates">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="chip" data-filter="today" role="tab" aria-selected="false">Today</button>
+        <button class="chip" data-filter="week" role="tab" aria-selected="false">This Week</button>
+        <button class="chip" data-filter="old" role="tab" aria-selected="false">Older</button>
+      </div>
+      <span class="toolbar__hint" id="resultCount"></span>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <!-- ============ TOP STORY (full width) ============ -->
+    <section class="hero-wrap" id="heroSection" aria-label="Top story today"></section>
+
+    <!-- ============ TODAY GRID (desktop: 3 columns) ============ -->
+    <section class="section" id="feedSection">
+      <header class="section__head">
+        <h2>More Updates Today</h2>
+        <span class="section__line"></span>
+      </header>
+      <div class="today-grid" id="todayGrid"></div>
+    </section>
+
+    <!-- ============ ARCHIVE (older = smaller) ============ -->
+    <section class="section" id="archiveSection">
+      <header class="section__head">
+        <h2>Older Updates</h2>
+        <span class="section__line"></span>
+      </header>
+      <div class="archive" id="archiveList"></div>
+      <div class="loadmore">
+        <button class="btn btn--primary btn--wide" id="loadMore" type="button">Load More Updates <span aria-hidden="true">↓</span></button>
+      </div>
+    </section>
+
+    <div class="empty" id="emptyState" hidden>
+      <div class="empty__icon">🔍</div>
+      <p class="empty__title">No updates found</p>
+      <p class="empty__sub">Try a different search term or filter.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Design mockup · Dummy data · Vanilla HTML + CSS + JS</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

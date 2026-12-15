@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Laptop preview — Market News</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: #0b0f1a;
+    font-family: Inter, system-ui, sans-serif;
+    color: #94a0bd;
+  }
+  .label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .laptop {
+    width: 910px;
+    height: 1000px;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 6px solid #1b2334;
+    background: #fff;
+  }
+  /* the iframe keeps a real 1366px viewport, only visually scaled down to fit */
+  .laptop iframe {
+    width: 1366px;
+    height: 1520px;
+    border: 0;
+    display: block;
+    transform: scale(.6589);
+    transform-origin: top left;
+  }
+</style>
+</head>
+<body>
+  <div class="label">Laptop · 1366px viewport (scaled to fit)</div>
+  <div class="laptop"><iframe src="index.html" title="1366px laptop preview"></iframe></div>
+</body>
+</html>

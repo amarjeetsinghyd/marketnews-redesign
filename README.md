@@ -2,6 +2,9 @@
 
 A modern redesign mockup of `https://insights.market/marketnews`, built with **plain HTML + CSS + JS** — no framework, no build step.
 
+**Live demo:** https://amarjeetsinghyd.github.io/marketnews-redesign/
+**Repo:** https://github.com/amarjeetsinghyd/marketnews-redesign
+
 Theme follows the live site: background `#eef4f8`, white surfaces, `#d7e2ee` borders, text `#0f172a`, accent blue `#2563eb`, accent green `#007f3f`, brand purple `#661dcc`, and the site's green → blue gradient. Font is Inter.
 
 Typography is copied from the live page's computed styles: body 16px / 400 / 1.5, page title 36px / 700, card title 18px / 900 / 1.28, meta pills 13px / 800, post body 16px / 400 in `#26384d`, letter-spacing normal everywhere, and the exact Inter fallback stack used by the site.
